@@ -1,0 +1,8 @@
+# enviroment folder
+venv/
+
+# Django specific files
+Ecommerce_Backend_Steps_Taken.docx
+
+# environment variables
+.env
